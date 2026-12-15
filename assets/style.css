@@ -27,7 +27,7 @@ footer{background:var(--c1);color:#fff;padding:44px 5vw}footer a{color:#fff}.rev
 .gallery figcaption{padding:16px 20px;font-size:16px}
 .deep{background:#fff;border-radius:28px;padding:38px;box-shadow:0 22px 55px #0001;border-top:8px solid var(--accent)}
 .progress{position:fixed;top:0;left:0;height:4px;background:var(--accent);width:0;z-index:99}
-.fade{opacity:0;transform:translateY(24px);transition:.7s ease}.fade.show{opacity:1;transform:none}
+.fade{opacity:1;transform:none}.fade.show{opacity:1;transform:none}
 
 .warning .grid{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
 .hero h1,.hero .lede{color:#fff}
@@ -57,3 +57,5 @@ img{max-width:100%;height:auto}
 .directory a{background:#fff;border:1px solid #e8dfcd;border-radius:18px;padding:18px;text-decoration:none;color:inherit;transition:.25s}
 .directory a:hover{transform:translateY(-3px);box-shadow:0 18px 40px #0002}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.fade{opacity:1;transform:none}}
+
+section,h2{scroll-margin-top:110px}
